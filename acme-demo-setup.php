@@ -15,7 +15,7 @@ if ( ! defined( 'WPINC' ) ) {
  * @wordpress-plugin
  * Plugin Name:       Acme Demo Setup
  * Plugin URI:        
- * Description:       Acme Demo Setup
+ * Description:       Install Template Demo Library for Acme Themes
  * Version:           2.0.0
  * Author:            acmethemes
  * Author URI:        https://www.acmethemes.com/
