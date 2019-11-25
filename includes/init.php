@@ -171,7 +171,11 @@ class Acme_Demo_Setup {
         require_once ACME_DEMO_SETUP_PATH . 'includes/functions.php';
 		require_once ACME_DEMO_SETUP_PATH . 'includes/hooks.php';
 
-		$this->loader = new Acme_Demo_Setup_Loader();
+		/*API*/
+        require_once ACME_DEMO_SETUP_PATH . 'includes/api.php';
+
+
+        $this->loader = new Acme_Demo_Setup_Loader();
 
 	}
 
