@@ -15,6 +15,7 @@ function acme_demo_setup_get_theme_name(){
     $current_theme = wp_get_theme();
     return $current_theme->get('Name');
 }
+
 function acme_demo_setup_get_templates_lists( $theme_slug ){
     switch ($theme_slug):
         case "acmeblog":

@@ -4,7 +4,7 @@ Contributors: acmethemes, codersantosh
 Tags: demo, dummydata, import, acmethemes, themes, oneclick, customizer, widget
 Requires at least: 4.8
 Tested up to: 5.3
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,12 @@ If you have the issues on the plugin [Visit Support Page](https://wordpress.org/
 1. Acme Demo Setup
 
 == Changelog ==
+
+= 2.0.1
+* all screenshot image jpeg
+* optimized image size
+* api added for acmethemes demo
+* Minor changes
 
 = 2.0.0
 * Rewriting plugin using Advanced Import
