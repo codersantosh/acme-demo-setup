@@ -9,7 +9,7 @@ if ( ! class_exists( 'Acme_Demo_Setup_Template_Library_Api' ) ) {
 	 * @since 2.0.1
      *
      * Call like this
-     * SITEURL/wp-json/acme-demo-api/v1/fetch_templates/
+     * SITEURL/wp-json/acmethemes-demo-api/v1/fetch_templates/
 	 *
 	 */
 	class Acme_Demo_Setup_Template_Library_Api extends WP_Rest_Controller {
@@ -19,7 +19,7 @@ if ( ! class_exists( 'Acme_Demo_Setup_Template_Library_Api' ) ) {
 		 *
 		 * @var Acme_Demo_Setup_Template_Library_Api
 		 */
-		public $namespace = 'acme-demo-api/';
+		public $namespace = 'acmethemes-demo-api/';
 
 		/**
 		 * Rest route version.
