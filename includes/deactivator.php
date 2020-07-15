@@ -31,8 +31,5 @@ class Acme_Demo_Setup_Deactivator {
 	 */
 	public static function deactivate() {
         update_option( '__acme_demo_setup_do_redirect', false );
-
-
     }
-
 }

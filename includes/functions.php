@@ -2423,7 +2423,124 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Contact Form 7',
                             'slug'      => 'contact-form-7',
-                            'main_file'      => 'wp-contact-form-7.php',
+                            'main_file' => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+                'demo-3' =>array(
+                    'title' => __( 'Demo 3', 'acmeblog' ),/*Title*/
+                    'is_premium' => false,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo', 'demo-3' ),/*Search keyword*/
+                    'categories' => array( 'shop' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-2',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Acme Fix Images',
+                            'slug'      => 'acme-fix-images',
+                        ),
+                        array(
+                            'name'      => 'WooCommerce',
+                            'slug'      => 'woocommerce'
+                        ),
+                        array(
+                            'name'      => 'YITH WooCommerce Wishlist',
+                            'slug'      => 'yith-woocommerce-wishlist'
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file' => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+                'demo-4' =>array(
+                    'title' => __( 'Demo 4', 'acmeblog' ),/*Title*/
+                    'is_premium' => false,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo', 'demo-4' ),/*Search keyword*/
+                    'categories' => array( 'shop' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-3',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Acme Fix Images',
+                            'slug'      => 'acme-fix-images',
+                        ),
+                        array(
+                            'name'      => 'WooCommerce',
+                            'slug'      => 'woocommerce'
+                        ),
+                        array(
+                            'name'      => 'YITH WooCommerce Wishlist',
+                            'slug'      => 'yith-woocommerce-wishlist'
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file' => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+                'demo-5' =>array(
+                    'title' => __( 'Demo 5 RTL', 'acmeblog' ),/*Title*/
+                    'is_premium' => false,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo', 'demo-5' ),/*Search keyword*/
+                    'categories' => array( 'shop' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-4',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Acme Fix Images',
+                            'slug'      => 'acme-fix-images',
+                        ),
+                        array(
+                            'name'      => 'WooCommerce',
+                            'slug'      => 'woocommerce'
+                        ),
+                        array(
+                            'name'      => 'YITH WooCommerce Wishlist',
+                            'slug'      => 'yith-woocommerce-wishlist'
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file' => 'wp-contact-form-7.php',
                         ),
                     )
                 ),
@@ -2523,6 +2640,84 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
                     'demo_url' => 'http://www.demo.acmethemes.com/online-shop-pro/home-2',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Acme Fix Images',
+                            'slug'      => 'acme-fix-images',
+                        ),
+                        array(
+                            'name'      => 'WooCommerce',
+                            'slug'      => 'woocommerce'
+                        ),
+                        array(
+                            'name'      => 'YITH WooCommerce Wishlist',
+                            'slug'      => 'yith-woocommerce-wishlist'
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file'      => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+                'demo-4' =>array(
+                    'title' => __( 'Demo 4', 'acmeblog' ),/*Title*/
+                    'is_premium' => true,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo', 'demo-4' ),/*Search keyword*/
+                    'categories' => array( 'shop' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop-pro/home-3',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Acme Fix Images',
+                            'slug'      => 'acme-fix-images',
+                        ),
+                        array(
+                            'name'      => 'WooCommerce',
+                            'slug'      => 'woocommerce'
+                        ),
+                        array(
+                            'name'      => 'YITH WooCommerce Wishlist',
+                            'slug'      => 'yith-woocommerce-wishlist'
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file'      => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+                'demo-5' =>array(
+                    'title' => __( 'Demo 5 RTL', 'acmeblog' ),/*Title*/
+                    'is_premium' => true,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo', 'demo-5' ),/*Search keyword*/
+                    'categories' => array( 'shop' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop-pro/rtl-demo/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
