@@ -859,11 +859,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
-                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/master/demo-1/content.json',
-                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/master/demo-1/options.json',
-                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/master/demo-1/widgets.json'
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
-                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/master/demo-1/screenshot.jpg',/*Screenshot of block*/
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
                     'demo_url' => 'http://www.demo.acmethemes.com/weblog/',/*Demo Url*/
                     /**/
                     'plugins' => array(
