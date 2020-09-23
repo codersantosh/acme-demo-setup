@@ -55,6 +55,7 @@ if ( ! class_exists( 'Acme_Demo_Setup_Template_Library_Api' ) ) {
                                 'description' => __( 'Theme Slug', 'acme-demo-setup' ),
                             ),
                         ),
+                        'permission_callback' => '__return_true',
                     ),
                 )
             );

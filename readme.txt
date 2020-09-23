@@ -5,6 +5,7 @@ Tags: demo, dummydata, import, acmethemes, themes, oneclick, customizer, widget
 Requires at least: 4.8
 Tested up to: 5.5.1
 Stable tag: 2.0.3
+Requires PHP: 5.6.20
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -53,43 +54,44 @@ If you have the issues on the plugin [Visit Support Page](https://wordpress.org/
 == Changelog ==
 
 
-= 2.0.2
+= 2.0.3 =
 * Fixed : Weblog demo url
+* Fixed : Restapi notice
 
-= 2.0.2
+= 2.0.2 =
 * Added : Online Shop Demos
 * Added : Online Shop Pro Demos
 
-= 2.0.1
+= 2.0.1 =
 * all screenshot image jpeg
 * optimized image size
 * api added for acmethemes demo
 * Minor changes
 
-= 2.0.0
+= 2.0.0 =
 * Rewriting plugin using Advanced Import
 
-= 1.0.7
+= 1.0.7 =
 * Fixed : Alternative File extension checker
 
-= 1.0.6
+= 1.0.6 =
 * Fixed : Memory Limit on parser
 
-= 1.0.5
+= 1.0.5 =
 * Fixed : Text Domain
 * Added : Error
 
-= 1.0.4
+= 1.0.4 =
 * Fixed : undefined function ZipArchive on some hosting
 
-= 1.0.3
+= 1.0.3 =
 * Update : Read Me
 
-= 1.0.2
+= 1.0.2 =
 * Fixed issue with Menu import in PHP 7
 
-= 1.0.1
+= 1.0.1 =
 * Implement ajax to import
 
-= 1.0.0
+= 1.0.0 =
 * Initial Release
