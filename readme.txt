@@ -3,8 +3,8 @@
 Contributors: acmethemes, codersantosh
 Tags: demo, dummydata, import, acmethemes, themes, oneclick, customizer, widget
 Requires at least: 4.8
-Tested up to: 5.5.1
-Stable tag: 2.0.3
+Tested up to: 5.7.1
+Stable tag: 2.0.4
 Requires PHP: 5.6.20
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -53,6 +53,8 @@ If you have the issues on the plugin [Visit Support Page](https://wordpress.org/
 
 == Changelog ==
 
+= 2.0.4 =
+* Updated : Latest version test
 
 = 2.0.3 =
 * Fixed : Weblog demo url
