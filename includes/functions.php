@@ -410,10 +410,6 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'acme-fix-images',
                         ),
                         array(
-                            'name'      => 'WooCommerce',
-                            'slug'      => 'woocommerce'
-                        ),
-                        array(
                             'name'      => 'Contact Form 7',
                             'slug'      => 'contact-form-7',
                             'main_file'      => 'wp-contact-form-7.php',
