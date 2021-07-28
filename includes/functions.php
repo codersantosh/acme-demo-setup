@@ -3052,6 +3052,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WPForms Lite',
                             'slug'      => 'wpforms-lite',
+                            'main_file'      => 'wpforms.php',
                         ),
                     )
                 ),
