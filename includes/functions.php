@@ -1229,6 +1229,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1260,6 +1261,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1295,6 +1297,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1326,6 +1329,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1357,6 +1361,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1388,6 +1393,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1450,6 +1456,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'WordPress Gallery Plugin – NextGEN Gallery',
                             'slug'      => 'nextgen-gallery',
+                            'main_file'      => 'nggallery.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
