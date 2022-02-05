@@ -909,6 +909,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Widget for Social Page Feeds',
                             'slug'      => 'facebook-pagelike-widget',
+                            'main_file'      => 'facebook_widget.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -948,6 +949,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Widget for Social Page Feeds',
                             'slug'      => 'facebook-pagelike-widget',
+                            'main_file'      => 'facebook_widget.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -987,6 +989,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Widget for Social Page Feeds',
                             'slug'      => 'facebook-pagelike-widget',
+                            'main_file'      => 'facebook_widget.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1026,6 +1029,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Widget for Social Page Feeds',
                             'slug'      => 'facebook-pagelike-widget',
+                            'main_file'      => 'facebook_widget.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1065,6 +1069,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Widget for Social Page Feeds',
                             'slug'      => 'facebook-pagelike-widget',
+                            'main_file'      => 'facebook_widget.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -1108,6 +1113,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         array(
                             'name'      => 'Widget for Social Page Feeds',
                             'slug'      => 'facebook-pagelike-widget',
+                            'main_file'      => 'facebook_widget.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
