@@ -2423,7 +2423,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2462,7 +2463,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2501,7 +2503,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2540,7 +2543,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2583,7 +2587,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2661,7 +2666,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2700,7 +2706,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
@@ -2739,7 +2746,8 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         ),
                         array(
                             'name'      => 'YITH WooCommerce Wishlist',
-                            'slug'      => 'yith-woocommerce-wishlist'
+                            'slug'      => 'yith-woocommerce-wishlist',
+                            'main_file' => 'init.php',
                         ),
                         array(
                             'name'      => 'Contact Form 7',
