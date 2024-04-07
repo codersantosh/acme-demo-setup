@@ -1,8 +1,8 @@
 <?php
 // If this file is called directly, abort.
 if ( ! defined( 'WPINC' ) ) {
-    echo 'Hi there!  I\'m just a plugin, not much I can do when called directly.';
-    exit;
+	echo 'Hi there!  I\'m just a plugin, not much I can do when called directly.';
+	exit;
 }
 
 /**
@@ -14,9 +14,9 @@ if ( ! defined( 'WPINC' ) ) {
  *
  * @wordpress-plugin
  * Plugin Name:       Acme Demo Setup
- * Plugin URI:        
+ * Plugin URI:
  * Description:       Install Template Demo Library for Acme Themes
- * Version:           2.0.8
+ * Version:           2.0.9
  * Author:            acmethemes
  * Author URI:        https://www.acmethemes.com/
  * License:           GPL-2.0+
@@ -26,11 +26,11 @@ if ( ! defined( 'WPINC' ) ) {
  */
 
 /*Define Constants for this plugin*/
-define( 'ACME_DEMO_SETUP_VERSION', '2.0.8' );
+define( 'ACME_DEMO_SETUP_VERSION', '2.0.9' );
 define( 'ACME_DEMO_SETUP_PLUGIN_NAME', 'acme-demo-setup' );
 define( 'ACME_DEMO_SETUP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ACME_DEMO_SETUP_URL', plugin_dir_url( __FILE__ ) );
-define( 'ACME_DEMO_SETUP_TEMPLATE_URL', ACME_DEMO_SETUP_URL.'includes/demo-data/' );
+define( 'ACME_DEMO_SETUP_TEMPLATE_URL', ACME_DEMO_SETUP_URL . 'includes/demo-data/' );
 define( 'ACME_DEMO_SETUP_SCRIPT_PREFIX', ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) ? '' : '' );
 
 /**
@@ -38,8 +38,8 @@ define( 'ACME_DEMO_SETUP_SCRIPT_PREFIX', ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_D
  * This action is documented in includes/class-acme-demo-setup-activator.php
  */
 function activate_acme_demo_setup() {
-    require_once ACME_DEMO_SETUP_PATH . 'includes/activator.php';
-    Acme_Demo_Setup_Activator::activate();
+	require_once ACME_DEMO_SETUP_PATH . 'includes/activator.php';
+	Acme_Demo_Setup_Activator::activate();
 }
 
 
@@ -55,8 +55,8 @@ require ACME_DEMO_SETUP_PATH . 'includes/init.php';
  * This action is documented in includes/class-acme-demo-setup-deactivator.php
  */
 function deactivate_acme_demo_setup() {
-    require_once ACME_DEMO_SETUP_PATH . 'includes/deactivator.php';
-    Acme_Demo_Setup_Deactivator::deactivate();
+	require_once ACME_DEMO_SETUP_PATH . 'includes/deactivator.php';
+	Acme_Demo_Setup_Deactivator::deactivate();
 }
 
 register_activation_hook( __FILE__, 'activate_acme_demo_setup' );
@@ -71,11 +71,11 @@ register_deactivation_hook( __FILE__, 'deactivate_acme_demo_setup' );
  *
  * @since    1.0.0
  */
-if( !function_exists( 'run_acme_demo_setup')){
+if ( ! function_exists( 'run_acme_demo_setup' ) ) {
 
-    function run_acme_demo_setup() {
+	function run_acme_demo_setup() {
 
-        return Acme_Demo_Setup::instance();
-    }
-    run_acme_demo_setup()->run();
+		return Acme_Demo_Setup::instance();
+	}
+	run_acme_demo_setup()->run();
 }
