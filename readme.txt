@@ -1,7 +1,7 @@
 === Acme Demo Setup ===
 
 Contributors: acmethemes, codersantosh
-Tags: advanced import, demo, dummydata, import, acmethemes, themes, oneclick, customizer, widget
+Tags: advanced import, demo import, dummydata, acmethemes, oneclick demo import
 Requires at least: 4.8
 Tested up to: 6.6
 Stable tag: 2.1.0
@@ -9,8 +9,7 @@ Requires PHP: 5.6.20
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Setup you site with dummy data easily. Import settings, widgets and content with one click.  Your dummy data must have ZIP file of xml, dat and wie file. Put all this three files on one ZIP folder and import the ZIP file and
-your site will be ready within few seconds.
+Easily set up your site with dummy data. Import settings, widgets, and content in one click using Advanced Import.
 
 == Description ==
 
