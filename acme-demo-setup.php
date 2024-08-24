@@ -8,12 +8,13 @@ if ( ! defined( 'WPINC' ) ) {
 /**
  *
  * @link              https://www.acmethemes.com/
- * @since             2.0.0
+ * @since             2.1.0
  * @package           Acme Themes
  * @subpackage        Acme Demo Setup
  *
  * @wordpress-plugin
  * Plugin Name:       Acme Demo Setup
+ * Requires Plugins:  advanced-import
  * Plugin URI:
  * Description:       Install Template Demo Library for Acme Themes
  * Version:           2.0.9

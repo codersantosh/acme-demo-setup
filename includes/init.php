@@ -84,7 +84,7 @@ class Acme_Demo_Setup {
 
 		// Only run these methods if they haven't been ran previously
 		if ( null === $instance ) {
-			$instance = new Acme_Demo_Setup;
+			$instance = new Acme_Demo_Setup();
 		}
 
 		// Always return the instance
@@ -106,20 +106,18 @@ class Acme_Demo_Setup {
 		} else {
 			$this->version = '1.0.0';
 		}
-		$this->plugin_name = 'acme-demo-setup';
-		$this->plugin_full_name = esc_html__('Acme Demo Setup','acme-demo-setup');
+		$this->plugin_name      = 'acme-demo-setup';
+		$this->plugin_full_name = esc_html__( 'Acme Demo Setup', 'acme-demo-setup' );
 
 		$this->load_dependencies();
 		$this->set_locale();
 
-		if ( acme_demo_setup_get_current_theme_author() == 'acmethemes') {
+		if ( acme_demo_setup_get_current_theme_author() == 'acmethemes' ) {
 			$this->define_hooks();
 			$this->load_hooks();
-		}
-		else {
+		} else {
 			add_action( 'admin_notices', array( $this, 'acme_demo_setup_missing_notice' ) );
 		}
-
 	}
 
 	/**
@@ -130,9 +128,9 @@ class Acme_Demo_Setup {
 	 */
 	public function acme_demo_setup_missing_notice() {
 
-		$search_url = in_array( 'acmethemes', array_keys( wp_get_themes()), true ) ? admin_url( 'theme-install.php?search=acmethemes' ) : admin_url( 'theme-install.php?search=acmethemes' );
+		$search_url = in_array( 'acmethemes', array_keys( wp_get_themes() ), true ) ? admin_url( 'theme-install.php?search=acmethemes' ) : admin_url( 'theme-install.php?search=acmethemes' );
 
-		echo '<div class="error notice is-dismissible"><p><strong>' . $this->plugin_full_name . '</strong> &#8211; ' . sprintf( esc_html__( 'This plugin requires %s Theme to be activated to work.', 'acme-demo-setup' ), '<a href="'.esc_url( $search_url ).'">' . esc_html__('Acme Themes','acme-demo-setup'). '</a>' ) . '</p></div>';
+		echo '<div class="error notice is-dismissible"><p><strong>' . $this->plugin_full_name . '</strong> &#8211; ' . sprintf( esc_html__( 'This plugin requires %s Theme to be activated to work.', 'acme-demo-setup' ), '<a href="' . esc_url( $search_url ) . '">' . esc_html__( 'Acme Themes', 'acme-demo-setup' ) . '</a>' ) . '</p></div>';
 	}
 
 	/**
@@ -168,15 +166,13 @@ class Acme_Demo_Setup {
 		/**
 		 * The class responsible for defining all actions that occur in the admin area.
 		 */
-        require_once ACME_DEMO_SETUP_PATH . 'includes/functions.php';
+		require_once ACME_DEMO_SETUP_PATH . 'includes/functions.php';
 		require_once ACME_DEMO_SETUP_PATH . 'includes/hooks.php';
 
 		/*API*/
-        require_once ACME_DEMO_SETUP_PATH . 'includes/api.php';
+		require_once ACME_DEMO_SETUP_PATH . 'includes/api.php';
 
-
-        $this->loader = new Acme_Demo_Setup_Loader();
-
+		$this->loader = new Acme_Demo_Setup_Loader();
 	}
 
 	/**
@@ -193,7 +189,6 @@ class Acme_Demo_Setup {
 		$plugin_i18n = new Acme_Demo_Setup_i18n();
 
 		$this->loader->add_action( 'plugins_loaded', $plugin_i18n, 'load_plugin_textdomain' );
-
 	}
 
 	/**
@@ -206,13 +201,14 @@ class Acme_Demo_Setup {
 	private function define_hooks() {
 
 		$plugin_admin = acme_demo_setup_hooks();
-        $this->loader->add_action( 'admin_init', $plugin_admin, 'redirect' );
-        $this->loader->add_action( 'advanced_import_demo_lists', $plugin_admin, 'add_demo_lists',999 );
-        $this->loader->add_action( 'admin_menu', $plugin_admin, 'import_menu' );
-        $this->loader->add_action( 'wp_ajax_acme_demo_setup_getting_started', $plugin_admin, 'install_advanced_import' );
-        $this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_styles' );
-        $this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts' );
-    }
+		$this->loader->add_action( 'admin_init', $plugin_admin, 'redirect' );
+		$this->loader->add_action( 'advanced_import_demo_lists', $plugin_admin, 'add_demo_lists', 999 );
+		$this->loader->add_action( 'admin_menu', $plugin_admin, 'import_menu' );
+		$this->loader->add_filter( 'plugin_action_links_acme-demo-setup/acme-demo-setup.php', $plugin_admin, 'add_plugin_links', 10, 4 );
+		$this->loader->add_action( 'wp_ajax_acme_demo_setup_getting_started', $plugin_admin, 'install_advanced_import' );
+		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_styles' );
+		$this->loader->add_action( 'admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts' );
+	}
 
 	/**
 	 * Run the loader to execute all of the hooks with WordPress.
@@ -253,5 +249,4 @@ class Acme_Demo_Setup {
 	public function get_version() {
 		return $this->version;
 	}
-
 }

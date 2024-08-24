@@ -3,8 +3,8 @@
 Contributors: acmethemes, codersantosh
 Tags: advanced import, demo, dummydata, import, acmethemes, themes, oneclick, customizer, widget
 Requires at least: 4.8
-Tested up to: 6.5
-Stable tag: 2.0.9
+Tested up to: 6.6
+Stable tag: 2.1.0
 Requires PHP: 5.6.20
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -52,6 +52,11 @@ If you have the issues on the plugin [Visit Support Page](https://wordpress.org/
 1. Acme Demo Setup
 
 == Changelog ==
+
+= 2.1.0 =
+* Added:    Plugin link to Import.
+* Added:    Requires Plugins.
+* Updated : Latest version test
 
 = 2.0.9 =
 * Updated : Latest version test
