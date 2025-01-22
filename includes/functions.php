@@ -3436,7 +3436,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/options.json',
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
-                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.png',/*Screenshot of block*/
                     'demo_url' => 'http://www.demo.acmethemes.com/wow-blog/',/*Demo Url*/
                     /**/
                     'plugins' => array(
