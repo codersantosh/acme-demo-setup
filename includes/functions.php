@@ -3422,6 +3422,37 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                 ),
             );
             break;
+        case "wow-blog":
+            $demo_templates_lists = array(
+                'demo-1' =>array(
+                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'is_premium' => false,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
+                    'categories' => array( 'blog' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'http://www.demo.acmethemes.com/wow-blog/',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file'      => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+            );
+            break;
         default:
             $demo_templates_lists = array();
     endswitch;
