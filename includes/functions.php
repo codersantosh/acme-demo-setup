@@ -211,6 +211,7 @@ function acme_demo_setup_get_all_templates(){
     foreach ($all_themes as $single_theme) {
         $single_demo_lists = acme_demo_setup_get_templates_lists($single_theme['slug']);
         foreach ($single_demo_lists as $single_demo_list) {
+            $single_demo_list['title'] = $single_demo_list['title'].' - '.$single_theme['title'];
             $single_demo_list['type'] = 'classic';
             $single_demo_list['theme'] = $single_theme;
             $all_demo_list[] = $single_demo_list;
