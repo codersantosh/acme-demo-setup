@@ -15,6 +15,209 @@ function acme_demo_setup_get_theme_name(){
     $current_theme = wp_get_theme();
     return $current_theme->get('Name');
 }
+function acme_demo_setup_get_all_templates(){
+    $all_themes = array(
+        array(
+            'title' => __( 'AcmeBlog', 'acme-demo-setup' ),
+            'slug' => 'acmeblog',
+        ),
+        array(
+            'title' => __( 'AcmeBlogPro', 'acme-demo-setup' ),
+            'slug' => 'acmeblogpro',
+        ),
+        array(
+            'title' => __( 'SuperMag', 'acme-demo-setup' ),
+            'slug' => 'supermag',
+        ),
+        array(
+            'title' => __( 'SuperMagPro', 'acme-demo-setup' ),
+            'slug' => 'supermagpro',
+        ),
+        array(
+            'title' => __( 'Corporate Plus', 'acme-demo-setup' ),
+            'slug' => 'corporate-plus',
+        ),
+        array(
+            'title' => __( 'Corporate Plus Pro', 'acme-demo-setup' ),
+            'slug' => 'corporate-plus-pro',
+        ),
+        array(
+            'title' => __( 'Infinite Photography', 'acme-demo-setup' ),
+            'slug' => 'infinite-photography',
+        ),
+        array(
+            'title' => __( 'Infinite Photography Pro', 'acme-demo-setup' ),
+            'slug' => 'infinite-photography-pro',
+        ),
+        array(
+            'title' => __( 'SuperNews', 'acme-demo-setup' ),
+            'slug' => 'supernews',
+        ),
+        array(
+            'title' => __( 'SuperNewsPro', 'acme-demo-setup' ),
+            'slug' => 'supernewspro',
+        ),
+        array(
+            'title' => __( 'Weblog', 'acme-demo-setup' ),
+            'slug' => 'weblog',
+        ),
+        array(
+            'title' => __( 'WeblogPro', 'acme-demo-setup' ),
+            'slug' => 'weblogpro',
+        ),
+        array(
+            'title' => __( 'DuperMag', 'acme-demo-setup' ),
+            'slug' => 'dupermag',
+        ),
+        array(
+            'title' => __( 'DuperMagPro', 'acme-demo-setup' ),
+            'slug' => 'dupermagpro',
+        ),
+        array(
+            'title' => __( 'AcmePhoto', 'acme-demo-setup' ),
+            'slug' => 'acmephoto',
+        ),
+        array(
+            'title' => __( 'AcmePhotoPro', 'acme-demo-setup' ),
+            'slug' => 'acmephotopro',
+        ),
+        array(
+            'title' => __( 'Mercantile', 'acme-demo-setup' ),
+            'slug' => 'mercantile',
+        ),
+        array(
+            'title' => __( 'MercantilePro', 'acme-demo-setup' ),
+            'slug' => 'mercantilepro',
+        ),
+        array(
+            'title' => __( 'Read More', 'acme-demo-setup' ),
+            'slug' => 'read-more',
+        ),
+        array(
+            'title' => __( 'Read More Pro', 'acme-demo-setup' ),
+            'slug' => 'read-more-pro',
+        ),
+        array(
+            'title' => __( 'Education Base', 'acme-demo-setup' ),
+            'slug' => 'education-base',
+        ),
+        array(
+            'title' => __( 'Education Base Pro', 'acme-demo-setup' ),
+            'slug' => 'education-base-pro',
+        ),
+        array(
+            'title' => __( 'Prolific', 'acme-demo-setup' ),
+            'slug' => 'prolific',
+        ),
+        array(
+            'title' => __( 'ProlificPro', 'acme-demo-setup' ),
+            'slug' => 'prolificpro',
+        ),
+        array(
+            'title' => __( 'Medical Circle', 'acme-demo-setup' ),
+            'slug' => 'medical-circle',
+        ),
+        array(
+            'title' => __( 'Medical Circle Pro', 'acme-demo-setup' ),
+            'slug' => 'medical-circle-pro',
+        ),
+        array(
+            'title' => __( 'Online Shop', 'acme-demo-setup' ),
+            'slug' => 'online-shop',
+        ),
+        array(
+            'title' => __( 'Online Shop Pro', 'acme-demo-setup' ),
+            'slug' => 'online-shop-pro',
+        ),
+        array(
+            'title' => __( 'Event Star', 'acme-demo-setup' ),
+            'slug' => 'event-star',
+        ),
+        array(
+            'title' => __( 'Event Star Pro', 'acme-demo-setup' ),
+            'slug' => 'event-star-pro',
+        ),
+        array(
+            'title' => __( 'Construction Field Pro', 'acme-demo-setup' ),
+            'slug' => 'construction-field-pro',
+        ),
+        array(
+            'title' => __( 'Construction Field', 'acme-demo-setup' ),
+            'slug' => 'construction-field',
+        ),
+        array(
+            'title' => __( 'Beauty Studio Pro', 'acme-demo-setup' ),
+            'slug' => 'beauty-studio-pro',
+        ),
+        array(
+            'title' => __( 'Beauty Studio', 'acme-demo-setup' ),
+            'slug' => 'beauty-studio',
+        ),
+        array(
+            'title' => __( 'Lawyer Zone Pro', 'acme-demo-setup' ),
+            'slug' => 'lawyer-zone-pro',
+        ),
+        array(
+            'title' => __( 'Lawyer Zone', 'acme-demo-setup' ),
+            'slug' => 'lawyer-zone',
+        ),
+        array(
+            'title' => __( 'Travel Way Pro', 'acme-demo-setup' ),
+            'slug' => 'travel-way-pro',
+        ),
+        array(
+            'title' => __( 'Travel Way', 'acme-demo-setup' ),
+            'slug' => 'travel-way',
+        ),
+        array(
+            'title' => __( 'Fitness Hub Pro', 'acme-demo-setup' ),
+            'slug' => 'fitness-hub-pro',
+        ),
+        array(
+            'title' => __( 'Fitness Hub', 'acme-demo-setup' ),
+            'slug' => 'fitness-hub',
+        ),
+        array(
+            'title' => __( 'Restaurant Recipe Pro', 'acme-demo-setup' ),
+            'slug' => 'restaurant-recipe-pro',
+        ),
+        array(
+            'title' => __( 'Restaurant Recipe', 'acme-demo-setup' ),
+            'slug' => 'restaurant-recipe',
+        ),
+        array(
+            'title' => __( 'Portfolio Web Pro', 'acme-demo-setup' ),
+            'slug' => 'portfolio-web-pro',
+        ),
+        array(
+            'title' => __( 'Portfolio Web', 'acme-demo-setup' ),
+            'slug' => 'portfolio-web',
+        ),
+        array(
+            'title' => __( 'Feminine Style Pro', 'acme-demo-setup' ),
+            'slug' => 'feminine-style-pro',
+        ),
+        array(
+            'title' => __( 'Feminine Style', 'acme-demo-setup' ),
+            'slug' => 'feminine-style',
+        ),
+        array(
+            'title' => __( 'WOW Blog', 'acme-demo-setup' ),
+            'slug' => 'wow-blog',
+        ),
+    );
+
+    $all_demo_list = array();
+    foreach ($all_themes as $single_theme) {
+        $single_demo_lists = acme_demo_setup_get_templates_lists($single_theme['slug']);
+        foreach ($single_demo_lists as $single_demo_list) {
+            $single_demo_list['type'] = 'classic';
+            $single_demo_list['theme'] = $single_theme;
+            $all_demo_list[] = $single_demo_list;
+        }
+    }
+    return $all_demo_list;
+}
 
 function acme_demo_setup_get_templates_lists( $theme_slug ){
     switch ($theme_slug):
@@ -2758,41 +2961,6 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                 ),
             );
             break;
-        case "event-star-pro":
-            $demo_templates_lists = array(
-                'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
-                    'is_premium' => true,/*Premium*/
-                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
-                    'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
-                    'categories' => array( 'event' ),/*Categories*/
-                    'template_url' => array(
-                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/content.json',
-                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/options.json',
-                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
-                    ),
-                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/event-star-pro/',/*Demo Url*/
-                    /**/
-                    'plugins' => array(
-                        array(
-                            'name'      => 'Gutentor',
-                            'slug'      => 'gutentor',
-                        ),
-                        array(
-                            'name'      => 'Page Builder by SiteOrigin',
-                            'slug'      => 'siteorigin-panels'
-                        ),
-                        array(
-                            'name'      => 'Contact Form 7',
-                            'slug'      => 'contact-form-7',
-                            'main_file'      => 'wp-contact-form-7.php',
-                        ),
-                    )
-                ),
-            );
-            break;
         case "event-star":
             $demo_templates_lists = array(
                 'demo-1' =>array(
@@ -2828,6 +2996,42 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                 ),
             );
             break;
+        case "event-star-pro":
+            $demo_templates_lists = array(
+                'demo-1' =>array(
+                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'is_premium' => true,/*Premium*/
+                    'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
+                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
+                    'categories' => array( 'event' ),/*Categories*/
+                    'template_url' => array(
+                        'content' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/content.json',
+                        'options' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/options.json',
+                        'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
+                    ),
+                    'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
+                    'demo_url' => 'http://www.demo.acmethemes.com/event-star-pro/',/*Demo Url*/
+                    /**/
+                    'plugins' => array(
+                        array(
+                            'name'      => 'Gutentor',
+                            'slug'      => 'gutentor',
+                        ),
+                        array(
+                            'name'      => 'Page Builder by SiteOrigin',
+                            'slug'      => 'siteorigin-panels'
+                        ),
+                        array(
+                            'name'      => 'Contact Form 7',
+                            'slug'      => 'contact-form-7',
+                            'main_file'      => 'wp-contact-form-7.php',
+                        ),
+                    )
+                ),
+            );
+            break;
+        
         case "construction-field-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
