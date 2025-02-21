@@ -19,198 +19,247 @@ function acme_demo_setup_get_theme_name(){
     return $current_theme->get('Name');
 }
 
-function acme_demo_setup_get_all_templates(){
-    $all_themes = array(
+function acme_demo_setup_get_all_items(){
+    return array(
         array(
             'title' => __( 'AcmeBlog', 'acme-demo-setup' ),
             'slug' => 'acmeblog',
+            'id' => 14,
         ),
         array(
             'title' => __( 'AcmeBlogPro', 'acme-demo-setup' ),
             'slug' => 'acmeblogpro',
+            'id' => 62,
         ),
         array(
             'title' => __( 'SuperMag', 'acme-demo-setup' ),
             'slug' => 'supermag',
+            'id' => 45,
         ),
         array(
             'title' => __( 'SuperMagPro', 'acme-demo-setup' ),
             'slug' => 'supermagpro',
+            'id' => 70,
         ),
         array(
             'title' => __( 'Corporate Plus', 'acme-demo-setup' ),
             'slug' => 'corporate-plus',
+            'id' => 49,
         ),
         array(
             'title' => __( 'Corporate Plus Pro', 'acme-demo-setup' ),
             'slug' => 'corporate-plus-pro',
+            'id' => 81,
         ),
         array(
             'title' => __( 'Infinite Photography', 'acme-demo-setup' ),
             'slug' => 'infinite-photography',
+            'id' => 53,
         ),
         array(
             'title' => __( 'Infinite Photography Pro', 'acme-demo-setup' ),
             'slug' => 'infinite-photography-pro',
+            'id' => 87,
         ),
         array(
             'title' => __( 'SuperNews', 'acme-demo-setup' ),
             'slug' => 'supernews',
+            'id' => 58,
         ),
         array(
             'title' => __( 'SuperNewsPro', 'acme-demo-setup' ),
             'slug' => 'supernewspro',
+            'id' => 95,
         ),
         array(
             'title' => __( 'Weblog', 'acme-demo-setup' ),
             'slug' => 'weblog',
+            'id' => 7318,
         ),
         array(
             'title' => __( 'WeblogPro', 'acme-demo-setup' ),
             'slug' => 'weblogpro',
+            'id' => 9066,
         ),
         array(
             'title' => __( 'DuperMag', 'acme-demo-setup' ),
             'slug' => 'dupermag',
+            'id' => 7021,
         ),
         array(
             'title' => __( 'DuperMagPro', 'acme-demo-setup' ),
             'slug' => 'dupermagpro',
+            'id' => 9114,
         ),
         array(
             'title' => __( 'AcmePhoto', 'acme-demo-setup' ),
             'slug' => 'acmephoto',
+            'id' => 8408,
         ),
         array(
             'title' => __( 'AcmePhotoPro', 'acme-demo-setup' ),
             'slug' => 'acmephotopro',
+            'id' => 11048,
         ),
         array(
             'title' => __( 'Mercantile', 'acme-demo-setup' ),
             'slug' => 'mercantile',
+            'id' => 9438,
         ),
         array(
             'title' => __( 'MercantilePro', 'acme-demo-setup' ),
             'slug' => 'mercantilepro',
+            'id' => 11645,
         ),
         array(
             'title' => __( 'Read More', 'acme-demo-setup' ),
             'slug' => 'read-more',
+            'id' => 10488,
         ),
         array(
             'title' => __( 'Read More Pro', 'acme-demo-setup' ),
             'slug' => 'read-more-pro',
+            'id' => 13150,
         ),
         array(
             'title' => __( 'Education Base', 'acme-demo-setup' ),
             'slug' => 'education-base',
+            'id' => 10077,
         ),
         array(
             'title' => __( 'Education Base Pro', 'acme-demo-setup' ),
             'slug' => 'education-base-pro',
+            'id' => 14418,
         ),
         array(
             'title' => __( 'Prolific', 'acme-demo-setup' ),
             'slug' => 'prolific',
+            'id' => 11888,
         ),
         array(
             'title' => __( 'ProlificPro', 'acme-demo-setup' ),
             'slug' => 'prolificpro',
+            'id' => 15686,
         ),
         array(
             'title' => __( 'Medical Circle', 'acme-demo-setup' ),
             'slug' => 'medical-circle',
+            'id' => 19808,
         ),
         array(
             'title' => __( 'Medical Circle Pro', 'acme-demo-setup' ),
             'slug' => 'medical-circle-pro',
+            'id' => 19814,
         ),
         array(
             'title' => __( 'Online Shop', 'acme-demo-setup' ),
             'slug' => 'online-shop',
+            'id' => 22713,
         ),
         array(
             'title' => __( 'Online Shop Pro', 'acme-demo-setup' ),
             'slug' => 'online-shop-pro',
+            'id' => 22784,
         ),
         array(
             'title' => __( 'Event Star', 'acme-demo-setup' ),
             'slug' => 'event-star',
+            'id' => 26169,
         ),
         array(
             'title' => __( 'Event Star Pro', 'acme-demo-setup' ),
             'slug' => 'event-star-pro',
+            'id' => 27473,
         ),
         array(
             'title' => __( 'Construction Field Pro', 'acme-demo-setup' ),
             'slug' => 'construction-field-pro',
+            'id' => 29082,
         ),
         array(
             'title' => __( 'Construction Field', 'acme-demo-setup' ),
             'slug' => 'construction-field',
+            'id' => 28978,
         ),
         array(
             'title' => __( 'Beauty Studio Pro', 'acme-demo-setup' ),
             'slug' => 'beauty-studio-pro',
+            'id' => 30641,
         ),
         array(
             'title' => __( 'Beauty Studio', 'acme-demo-setup' ),
             'slug' => 'beauty-studio',
+            'id' => 30634,
         ),
         array(
             'title' => __( 'Lawyer Zone Pro', 'acme-demo-setup' ),
             'slug' => 'lawyer-zone-pro',
+            'id' => 32296,
         ),
         array(
             'title' => __( 'Lawyer Zone', 'acme-demo-setup' ),
             'slug' => 'lawyer-zone',
+            'id' => 32294,
         ),
         array(
             'title' => __( 'Travel Way Pro', 'acme-demo-setup' ),
             'slug' => 'travel-way-pro',
+            'id' => 34518,
         ),
         array(
             'title' => __( 'Travel Way', 'acme-demo-setup' ),
             'slug' => 'travel-way',
+            'id' => 34472,
         ),
         array(
             'title' => __( 'Fitness Hub Pro', 'acme-demo-setup' ),
             'slug' => 'fitness-hub-pro',
+            'id' => 36384,
         ),
         array(
             'title' => __( 'Fitness Hub', 'acme-demo-setup' ),
             'slug' => 'fitness-hub',
+            'id' => 36374,
         ),
         array(
             'title' => __( 'Restaurant Recipe Pro', 'acme-demo-setup' ),
             'slug' => 'restaurant-recipe-pro',
+            'id' => 38932,
         ),
         array(
             'title' => __( 'Restaurant Recipe', 'acme-demo-setup' ),
             'slug' => 'restaurant-recipe',
+            'id' => 38925,
         ),
         array(
             'title' => __( 'Portfolio Web Pro', 'acme-demo-setup' ),
             'slug' => 'portfolio-web-pro',
+            'id' => 44490,
         ),
         array(
             'title' => __( 'Portfolio Web', 'acme-demo-setup' ),
             'slug' => 'portfolio-web',
+            'id' => 44448,
         ),
         array(
             'title' => __( 'Feminine Style Pro', 'acme-demo-setup' ),
             'slug' => 'feminine-style-pro',
+            'id' => 56041,
         ),
         array(
             'title' => __( 'Feminine Style', 'acme-demo-setup' ),
             'slug' => 'feminine-style',
+            'id' => 56037,
         ),
         array(
             'title' => __( 'WOW Blog', 'acme-demo-setup' ),
             'slug' => 'wow-blog',
+            'id' => 47069,
         ),
     );
-
+}
+function acme_demo_setup_get_all_templates(){
+    $all_themes = acme_demo_setup_get_all_items();
     $all_demo_list = array();
     foreach ($all_themes as $single_theme) {
         $single_demo_lists = acme_demo_setup_get_templates_lists($single_theme['slug']);

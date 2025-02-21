@@ -69,6 +69,17 @@ if ( ! class_exists( 'Acme_Demo_Setup_Template_Library_Api' ) ) {
 					),
 				)
 			);
+			register_rest_route(
+				$namespace,
+				'/all-items',
+				array(
+					array(
+						'methods'             => \WP_REST_Server::READABLE,
+						'callback'            => array( $this, 'get_all_items' ),
+						'permission_callback' => '__return_true',
+					),
+				)
+			);
 		}
 
 		/**
@@ -94,6 +105,16 @@ if ( ! class_exists( 'Acme_Demo_Setup_Template_Library_Api' ) ) {
 		public function get_all_templates( \WP_REST_Request $request ) {
 			$templates = acme_demo_setup_get_all_templates();
 			return rest_ensure_response( $templates );
+		}
+
+		/**
+		 * Function to get all items.
+		 *
+		 * @return array
+		 */
+		public function get_all_items( \WP_REST_Request $request ) {
+			$all_items = acme_demo_setup_get_all_items();
+			return rest_ensure_response( $all_items );
 		}
 
 		/**
