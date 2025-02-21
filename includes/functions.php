@@ -225,10 +225,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "acmeblog":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -260,10 +260,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "acmeblogpro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmeblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -291,10 +292,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmeblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -322,10 +324,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmeblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -357,10 +360,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmeblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -392,10 +396,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "supermag":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -423,10 +427,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -458,10 +462,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "supermagpro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supermagpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -489,10 +494,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supermagpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -520,10 +526,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supermagpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -551,10 +558,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supermagpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -586,10 +594,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "corporate-plus":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'business' ),/*Categories*/
                     'template_url' => array(
@@ -625,10 +633,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "corporate-plus-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/corporate-plus-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'business' ),/*Categories*/
                     'template_url' => array(
@@ -656,10 +665,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/corporate-plus-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array(  'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'business' ),/*Categories*/
                     'template_url' => array(
@@ -691,10 +701,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/corporate-plus-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array(  'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'business' ),/*Categories*/
                     'template_url' => array(
@@ -726,10 +737,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "infinite-photography":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -742,15 +753,15 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     /**/
                     'plugins' => array(
                         array(
-                            'name'      =>__( 'Gutentor','acmethemes' ),
+                            'name'      =>__( 'Gutentor','acme-demo-setup' ),
                             'slug'      => 'gutentor',
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
-                            'name'      => __( 'Contact Form 7','acmethemes' ),
+                            'name'      => __( 'Contact Form 7','acme-demo-setup' ),
                             'slug'      => 'contact-form-7',
                             'main_file' => 'wp-contact-form-7.php',
                         ),
@@ -761,10 +772,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "infinite-photography-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/infinite-photography-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -777,25 +789,26 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     /**/
                     'plugins' => array(
                         array(
-                            'name'      =>__( 'Gutentor','acmethemes' ),
+                            'name'      =>__( 'Gutentor','acme-demo-setup' ),
                             'slug'      => 'gutentor',
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
-                            'name'      => __( 'Contact Form 7','acmethemes' ),
+                            'name'      => __( 'Contact Form 7','acme-demo-setup' ),
                             'slug'      => 'contact-form-7',
                             'main_file' => 'wp-contact-form-7.php',
                         ),
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/infinite-photography-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -808,25 +821,26 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     /**/
                     'plugins' => array(
                         array(
-                            'name'      =>__( 'Gutentor','acmethemes' ),
+                            'name'      =>__( 'Gutentor','acme-demo-setup' ),
                             'slug'      => 'gutentor',
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
-                            'name'      => __( 'Contact Form 7','acmethemes' ),
+                            'name'      => __( 'Contact Form 7','acme-demo-setup' ),
                             'slug'      => 'contact-form-7',
                             'main_file' => 'wp-contact-form-7.php',
                         ),
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/infinite-photography-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -839,25 +853,26 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     /**/
                     'plugins' => array(
                         array(
-                            'name'      =>__( 'Gutentor','acmethemes' ),
+                            'name'      =>__( 'Gutentor','acme-demo-setup' ),
                             'slug'      => 'gutentor',
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
-                            'name'      => __( 'Contact Form 7','acmethemes' ),
+                            'name'      => __( 'Contact Form 7','acme-demo-setup' ),
                             'slug'      => 'contact-form-7',
                             'main_file' => 'wp-contact-form-7.php',
                         ),
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/infinite-photography-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo 4' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -870,15 +885,15 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     /**/
                     'plugins' => array(
                         array(
-                            'name'      =>__( 'Gutentor','acmethemes' ),
+                            'name'      =>__( 'Gutentor','acme-demo-setup' ),
                             'slug'      => 'gutentor',
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
-                            'name'      => __( 'Contact Form 7','acmethemes' ),
+                            'name'      => __( 'Contact Form 7','acme-demo-setup' ),
                             'slug'      => 'contact-form-7',
                             'main_file' => 'wp-contact-form-7.php',
                         ),
@@ -889,10 +904,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "supernews":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -924,10 +939,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "supernewspro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supernewspro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -955,10 +971,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supernewspro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -986,10 +1003,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supernewspro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1017,10 +1035,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/supernewspro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1052,10 +1071,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "weblog":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1083,10 +1102,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "weblogpro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/weblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1123,10 +1143,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/weblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1163,10 +1184,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/weblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1203,10 +1225,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/weblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1243,10 +1266,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-5' =>array(
-                    'title' => __( 'Demo 5', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 5', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/weblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-5' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1283,10 +1307,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-6' =>array(
-                    'title' => __( 'Demo 6', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 6', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/weblogpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-5' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1332,10 +1357,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "dupermag":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1363,10 +1388,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "dupermagpro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/dupermagpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1385,10 +1411,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/dupermagpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1411,10 +1438,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "acmephoto":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1443,10 +1470,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1479,10 +1506,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "acmephotopro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmephotopro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1511,10 +1539,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmephotopro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1543,10 +1572,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmephotopro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1575,10 +1605,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmephotopro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1607,10 +1638,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-5' =>array(
-                    'title' => __( 'Demo 5', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 5', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmephotopro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-5' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1638,10 +1670,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-6' =>array(
-                    'title' => __( 'Demo 6', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 6', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/acmephotopro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-6' ),/*Search keyword*/
                     'categories' => array( 'photo' ),/*Categories*/
                     'template_url' => array(
@@ -1674,10 +1707,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "mercantile":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1705,10 +1738,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1736,10 +1769,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1767,10 +1800,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1802,10 +1835,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "mercantilepro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/mercantilepro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1833,10 +1867,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/mercantilepro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1864,10 +1899,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/mercantilepro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1895,10 +1931,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/mercantilepro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1930,10 +1967,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-5' =>array(
-                    'title' => __( 'Demo 5', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 5', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/mercantilepro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-5' ),/*Search keyword*/
                     'categories' => array( 'mercantile' ),/*Categories*/
                     'template_url' => array(
@@ -1965,10 +2003,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "read-more":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -1996,10 +2034,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'woocommerce' ),/*Categories*/
                     'template_url' => array(
@@ -2031,10 +2069,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -2062,10 +2100,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -2097,10 +2135,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "read-more-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmethemes' ),/*Title*/
-                    'is_pro' => false,/*Premium*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
+                    'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/read-more-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes','acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes','acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -2128,10 +2167,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmethemes' ),/*Title*/
-                    'is_pro' => false,/*Premium*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
+                    'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/read-more-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-2' ),/*Search keyword*/
                     'categories' => array( 'woocommerce' ),/*Categories*/
                     'template_url' => array(
@@ -2163,10 +2203,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmethemes' ),/*Title*/
-                    'is_pro' => false,/*Premium*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
+                    'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/read-more-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-3' ),/*Search keyword*/
                     'categories' => array( 'magazine' ),/*Categories*/
                     'template_url' => array(
@@ -2194,10 +2235,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmethemes' ),/*Title*/
-                    'is_pro' => false,/*Premium*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
+                    'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/read-more-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmethemes' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-4' ),/*Search keyword*/
                     'categories' => array( 'personal-blog' ),/*Categories*/
                     'template_url' => array(
@@ -2229,10 +2271,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "education-base":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'education' ),/*Categories*/
                     'template_url' => array(
@@ -2264,10 +2306,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "education-base-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/education-base-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-2'  ),/*Search keyword*/
                     'categories' => array( 'education' ),/*Categories*/
                     'template_url' => array(
@@ -2299,10 +2342,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/education-base-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main','demo', 'demo-2' ),/*Search keyword*/
                     'categories' => array( 'education' ),/*Categories*/
                     'template_url' => array(
@@ -2334,10 +2378,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/education-base-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-3' ),/*Search keyword*/
                     'categories' => array( 'multipurpose' ),/*Categories*/
                     'template_url' => array(
@@ -2369,10 +2414,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/education-base-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main',  'demo','demo-4'),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -2408,10 +2454,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "prolific":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -2443,10 +2489,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "prolificpro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/prolificpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -2470,10 +2517,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/prolificpro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-2'),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
@@ -2501,10 +2549,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "medical-circle":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'medical' ),/*Categories*/
                     'template_url' => array(
@@ -2532,10 +2580,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "medical-circle-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/medical-circle-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ),/*Search keyword*/
                     'categories' => array( 'medical' ),/*Categories*/
                     'template_url' => array(
@@ -2563,10 +2612,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "online-shop":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1'),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2598,10 +2647,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-2' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2638,10 +2687,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-3' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2678,10 +2727,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-4' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2718,10 +2767,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-5' =>array(
-                    'title' => __( 'Demo 5 RTL', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 5 RTL', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-5' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2762,10 +2811,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "online-shop-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/online-shop-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo' ,'demo-1'),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2802,10 +2852,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-2' =>array(
-                    'title' => __( 'Demo 2', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 2', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/online-shop-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-2' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2841,10 +2892,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-3' =>array(
-                    'title' => __( 'Demo 3', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 3', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/online-shop-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-3' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2881,10 +2933,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-4' =>array(
-                    'title' => __( 'Demo 4', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 4', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/online-shop-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-4' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2921,10 +2974,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                     )
                 ),
                 'demo-5' =>array(
-                    'title' => __( 'Demo 5 RTL', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 5 RTL', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/online-shop-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo', 'demo-5' ),/*Search keyword*/
                     'categories' => array( 'shop' ),/*Categories*/
                     'template_url' => array(
@@ -2965,10 +3019,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "event-star":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'event' ),/*Categories*/
                     'template_url' => array(
@@ -3000,10 +3054,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "event-star-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/event-star-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'event' ),/*Categories*/
                     'template_url' => array(
@@ -3036,10 +3091,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "construction-field-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/construction-field-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'construction' ),/*Categories*/
                     'template_url' => array(
@@ -3071,10 +3127,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "construction-field":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'construction' ),/*Categories*/
                     'template_url' => array(
@@ -3106,10 +3162,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "beauty-studio-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/beauty-studio-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'beauty' ),/*Categories*/
                     'template_url' => array(
@@ -3142,10 +3199,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "beauty-studio":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'beauty' ),/*Categories*/
                     'template_url' => array(
@@ -3178,10 +3235,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "lawyer-zone-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/lawyer-zone-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'lawyer' ),/*Categories*/
                     'template_url' => array(
@@ -3213,10 +3271,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "lawyer-zone":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'lawyer' ),/*Categories*/
                     'template_url' => array(
@@ -3248,10 +3306,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "travel-way-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/travel-way-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'Travel' ),/*Categories*/
                     'template_url' => array(
@@ -3287,10 +3346,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "travel-way":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'travel' ),/*Categories*/
                     'template_url' => array(
@@ -3326,10 +3385,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "fitness-hub-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/fitness-hub-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'Fitness' ),/*Categories*/
                     'template_url' => array(
@@ -3361,10 +3421,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "fitness-hub":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'fitness' ),/*Categories*/
                     'template_url' => array(
@@ -3396,10 +3456,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "restaurant-recipe-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/restaurant-recipe-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'restaurant' ),/*Categories*/
                     'template_url' => array(
@@ -3420,7 +3481,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'siteorigin-panels'
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
@@ -3435,10 +3496,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "restaurant-recipe":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'restaurant' ),/*Categories*/
                     'template_url' => array(
@@ -3459,7 +3520,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'siteorigin-panels'
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
@@ -3474,10 +3535,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "portfolio-web-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/portfolio-web-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'portfolio' ),/*Categories*/
                     'template_url' => array(
@@ -3498,7 +3560,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'siteorigin-panels'
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
@@ -3513,10 +3575,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "portfolio-web":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'portfolio' ),/*Categories*/
                     'template_url' => array(
@@ -3537,7 +3599,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'siteorigin-panels'
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
@@ -3552,10 +3614,11 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "feminine-style-pro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => true,/*Premium*/
+                    'pro_url' => 'https://www.acmethemes.com/themes/feminine-style-pro/',/*pro url*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'feminine' ),/*Categories*/
                     'template_url' => array(
@@ -3576,7 +3639,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'siteorigin-panels'
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
@@ -3591,10 +3654,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "feminine-style":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'feminine' ),/*Categories*/
                     'template_url' => array(
@@ -3615,7 +3678,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                             'slug'      => 'siteorigin-panels'
                         ),
                         array(
-                            'name'      => __('Breadcrumb NavXT','acmethemes' ),
+                            'name'      => __('Breadcrumb NavXT','acme-demo-setup' ),
                             'slug'      => 'breadcrumb-navxt',
                         ),
                         array(
@@ -3630,10 +3693,10 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
         case "wow-blog":
             $demo_templates_lists = array(
                 'demo-1' =>array(
-                    'title' => __( 'Demo 1', 'acmeblog' ),/*Title*/
+                    'title' => __( 'Demo 1', 'acme-demo-setup' ),/*Title*/
                     'is_pro' => false,/*Premium*/
                     'type' => 'normal',/*Optional eg gutentor, elementor or other page builders*/
-                    'author' => __( 'Acme Themes', 'acmeblog' ),/*Author Name*/
+                    'author' => __( 'Acme Themes', 'acme-demo-setup' ),/*Author Name*/
                     'keywords' => array( 'main', 'demo','demo-1'),/*Search keyword*/
                     'categories' => array( 'blog' ),/*Categories*/
                     'template_url' => array(
