@@ -261,6 +261,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                 ),
             );
             break;
+            
         case "acmeblogpro":
             $demo_templates_lists = array(
                 'demo-1' =>array(
