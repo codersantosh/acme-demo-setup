@@ -155,7 +155,7 @@ jobs:
           cp -a includes "$staging/includes"
           cp -a languages/. "$staging/languages/"
           for f in acme-demo-setup.php readme.txt LICENSE uninstall.php; do cp "$f" "$staging/$f"; done
-          test -f "$staging/assets/js/acme-demo-setup.js"
+          test -f "$staging/assets/acme-demo-setup.js"
           test -f "$staging/includes/demo-data/acmeblog/demo-1/content.json"
           test -f "$staging/acme-demo-setup.php"
           test -f "$staging/LICENSE"
