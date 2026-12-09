@@ -1,7 +1,14 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 function acme_demo_setup_get_current_theme_author(){
     $current_theme = wp_get_theme();
-    return $current_theme->get('Author');
+    // Canonical form for comparisons: author headers in the wild vary
+    // by case/spacing/display name ("acmethemes", "AcmeThemes",
+    // "Acme Themes"). Only used for the author comparisons in
+    // init.php and hooks.php.
+    return preg_replace( '/[^a-z0-9]/', '', strtolower( trim( (string) $current_theme->get( 'Author' ) ) ) );
 }
 
 function acme_demo_setup_get_current_theme_slug(){
@@ -290,7 +297,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmeblog/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmeblog/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -327,7 +334,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmeblogpro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmeblogpro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -359,7 +366,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmeblogpro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmeblogpro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -391,7 +398,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmeblogpro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmeblogpro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -427,7 +434,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmeblogpro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmeblogpro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -462,7 +469,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supermag/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supermag/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -493,7 +500,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supermag/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supermag/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -529,7 +536,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supermagpro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supermagpro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -561,7 +568,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supermagpro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supermagpro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -593,7 +600,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supermagpro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supermagpro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -625,7 +632,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supermagpro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supermagpro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -660,7 +667,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/corporate-plus/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/corporate-plus/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -700,7 +707,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/corporate-plus-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/corporate-plus-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -732,7 +739,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://demo.acmethemes.com/corporate-plus-pro/store-demo/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/corporate-plus-pro/store-demo/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -768,7 +775,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://demo.acmethemes.com/corporate-plus-pro/medical/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/corporate-plus-pro/medical/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -803,7 +810,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/infinite-photography/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/infinite-photography/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -839,7 +846,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/infinite-photography-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/infinite-photography-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -871,7 +878,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/infinite-photography-pro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/infinite-photography-pro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -903,7 +910,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/infinite-photography-pro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/infinite-photography-pro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -935,7 +942,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/infinite-photography-pro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/infinite-photography-pro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -970,7 +977,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supernews/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supernews/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1006,7 +1013,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supernewspro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supernewspro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1038,7 +1045,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supernewspro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supernewspro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1070,7 +1077,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supernewspro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supernewspro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1102,7 +1109,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/supernewspro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/supernewspro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1137,7 +1144,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblog/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblog/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1169,7 +1176,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblogpro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblogpro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1210,7 +1217,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblogpro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblogpro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1251,7 +1258,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblogpro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblogpro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1292,7 +1299,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblogpro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblogpro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1333,7 +1340,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblogpro/home-4',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblogpro/home-4',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1374,7 +1381,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-6/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-6/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/weblogpro/home-5',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/weblogpro/home-5',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1423,7 +1430,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/dupermag/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/dupermag/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1455,7 +1462,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/dupermagpro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/dupermagpro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1478,7 +1485,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/dupermagpro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/dupermagpro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1504,7 +1511,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephoto/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephoto/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1536,7 +1543,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephoto/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephoto/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1573,7 +1580,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephotopro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephotopro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1606,7 +1613,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephotopro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephotopro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1639,7 +1646,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephotopro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephotopro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1672,7 +1679,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephotopro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephotopro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1705,7 +1712,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephotopro/home-4',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephotopro/home-4',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1737,7 +1744,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-6/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-6/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/acmephotopro/home-5',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/acmephotopro/home-5',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1773,7 +1780,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantile/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantile/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1804,7 +1811,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantile/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantile/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1835,7 +1842,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantile/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantile/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1866,7 +1873,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantile/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantile/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1902,7 +1909,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantilepro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantilepro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1934,7 +1941,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantilepro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantilepro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1966,7 +1973,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantilepro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantilepro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -1998,7 +2005,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantilepro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantilepro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2034,7 +2041,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/mercantilepro/home-4',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/mercantilepro/home-4',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2069,7 +2076,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2100,7 +2107,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2135,7 +2142,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2166,7 +2173,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2202,7 +2209,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2234,7 +2241,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more-pro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more-pro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2270,7 +2277,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more-pro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more-pro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2302,7 +2309,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/read-more-pro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/read-more-pro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2337,7 +2344,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/education-base/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/education-base/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2373,7 +2380,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/education-base-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/education-base-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2409,7 +2416,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/education-base-pro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/education-base-pro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2445,7 +2452,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/education-base-pro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/education-base-pro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2481,7 +2488,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/education-base-pro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/education-base-pro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2520,7 +2527,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/prolific/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/prolific/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2556,7 +2563,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/prolificpro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/prolificpro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2584,7 +2591,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/prolificpro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/prolificpro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2615,7 +2622,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/medical-circle/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/medical-circle/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2647,7 +2654,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/medical-circle-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/medical-circle-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2678,7 +2685,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2713,7 +2720,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2753,7 +2760,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2793,7 +2800,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2833,7 +2840,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-5/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop/home-4',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop/home-4',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2878,7 +2885,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2919,7 +2926,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-2/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop-pro/home-1',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop-pro/home-1',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -2959,7 +2966,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-3/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop-pro/home-2',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop-pro/home-2',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3000,7 +3007,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-4/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/online-shop-pro/home-3',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/online-shop-pro/home-3',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3085,7 +3092,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/event-star/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/event-star/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3121,7 +3128,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/event-star-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/event-star-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3158,7 +3165,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/construction-field-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/construction-field-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3193,7 +3200,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/construction-field/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/construction-field/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3229,7 +3236,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/beauty-studio-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/beauty-studio-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3265,7 +3272,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/beauty-studio/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/beauty-studio/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3302,7 +3309,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/lawyer-zone-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/lawyer-zone-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3337,7 +3344,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/lawyer-zone/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/lawyer-zone/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3373,7 +3380,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/travel-way-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/travel-way-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3412,7 +3419,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/travel-way/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/travel-way/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3452,7 +3459,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/fitness-hub-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/fitness-hub-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3487,7 +3494,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/fitness-hub/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/fitness-hub/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3523,7 +3530,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/restaurant-recipe-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/restaurant-recipe-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3562,7 +3569,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/restaurant-recipe/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/restaurant-recipe/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3602,7 +3609,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/portfolio-web-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/portfolio-web-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3641,7 +3648,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/portfolio-web/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/portfolio-web/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3681,7 +3688,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/feminine-style-pro/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/feminine-style-pro/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3720,7 +3727,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.jpg',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/feminine-style/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/feminine-style/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(
@@ -3759,7 +3766,7 @@ function acme_demo_setup_get_templates_lists( $theme_slug ){
                         'widgets' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/widgets.json'
                     ),
                     'screenshot_url' => ACME_DEMO_SETUP_TEMPLATE_URL.$theme_slug.'/demo-1/screenshot.png',/*Screenshot of block*/
-                    'demo_url' => 'http://www.demo.acmethemes.com/wow-blog/',/*Demo Url*/
+                    'demo_url' => 'https://demo.acmethemes.com/wow-blog/',/*Demo Url*/
                     /**/
                     'plugins' => array(
                         array(

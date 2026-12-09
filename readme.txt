@@ -2,12 +2,12 @@
 
 Contributors: acmethemes, codersantosh
 Tags: advanced import, demo import, dummydata, acmethemes, oneclick demo import
-Requires at least: 4.8
-Tested up to: 6.8
-Stable tag: 2.1.2
-Requires PHP: 5.6.20
+Requires at least: 6.5
+Tested up to: 7.2
+Stable tag: 2.1.3
+Requires PHP: 7.2
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Easily set up your site with dummy data. Import settings, widgets, and content in one click using Advanced Import.
 
@@ -51,6 +51,16 @@ If you have the issues on the plugin [Visit Support Page](https://wordpress.org/
 1. Acme Demo Setup
 
 == Changelog ==
+
+= 2.1.3 – 2026-12-09 =
+* Fixed: Theme detection now matches AcmeThemes authors case- and format-insensitively ("Acme Themes" display-name themes now activate the integration instead of silently doing nothing).
+* Security: Demo-catalog REST endpoint validates the theme slug (invalid values return a 400 JSON error instead of an empty success response) and case-normalizes known slugs.
+* Fixed: Demo list registration uses the filter (not the action alias) Advanced Import actually applies, with a guard against non-array values from other plugins in the chain.
+* Fixed: Getting Started button no longer redirects to an undefined URL when the installer response has no redirect target.
+* Fixed: Screenshot alt attribute on the demo import screen is now actually output; missing text domain corrected.
+* Changed: Demo preview links now use the canonical https://demo.acmethemes.com host.
+* Changed: Minimum requirements declared honestly — WordPress 6.5+ and PHP 7.2+ for this plugin (previously WordPress 4.8 / PHP 5.6.20). Note the Advanced Import-powered import flow additionally requires Advanced Import 2.0.0+, which itself requires PHP 7.4+. Tested up to WordPress 7.2.
+* Added: uninstall.php removes the activation redirect option; GPLv2 license file included; translation template shipped.
 
 = 2.1.2 =
 * Added: Tested with the latest WordPress.

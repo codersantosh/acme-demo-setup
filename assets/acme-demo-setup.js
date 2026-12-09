@@ -6,11 +6,13 @@ jQuery( document ).ready( function ( $ ) {
 	$( '.ads-gsm-btn' ).click( function ( e ) {
 		e.preventDefault();
 
+		var $btn = $( this );
+
 		// Show updating gif icon.
-        $( this ).addClass( 'updating-message' );
+        $btn.addClass( 'updating-message' );
 
 		// Change button text.
-        $( this ).text( acme_demo_setup.btn_text );
+        $btn.text( acme_demo_setup.btn_text );
 
 		$.ajax({
 			type: "POST",
@@ -20,13 +22,14 @@ jQuery( document ).ready( function ( $ ) {
                 security : acme_demo_setup.nonce
             },
 			success:function( response ) {
-                var redirect_uri;
-
-				redirect_uri         = response.data.redirect;
-                window.location.href = redirect_uri;
+				if ( response && response.success && response.data && response.data.redirect ) {
+					window.location.href = response.data.redirect;
+				} else {
+					$btn.removeClass( 'updating-message' );
+				}
 			},
-			error: function( xhr, ajaxOptions, thrownError ){
-				console.log(thrownError);
+			error: function(){
+				$btn.removeClass( 'updating-message' );
 			}
 		});
 	} );

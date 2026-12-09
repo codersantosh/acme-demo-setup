@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * The Acme Themes theme hooks callback functionality of the plugin.
@@ -91,7 +94,7 @@ class Acme_Demo_Setup_Hooks {
 	 */
 	public function import_menu() {
 		if ( ! class_exists( 'Advanced_Import' ) ) {
-			$this->hook_suffix[] = add_theme_page( esc_html__( 'Demo Import ', 'acme-demo-setup' ), esc_html__( 'Demo Import' ), 'manage_options', 'advanced-import', array( $this, 'demo_import_screen' ) );
+			$this->hook_suffix[] = add_theme_page( esc_html__( 'Demo Import ', 'acme-demo-setup' ), esc_html__( 'Demo Import', 'acme-demo-setup' ), 'manage_options', 'advanced-import', array( $this, 'demo_import_screen' ) );
 		}
 	}
 	/**
@@ -137,7 +140,7 @@ class Acme_Demo_Setup_Hooks {
 		?>
 		<div id="ads-notice">
 			<div class="ads-container">
-				<img class="ads-screenshot" src="<?php echo esc_url( acme_demo_setup_get_theme_screenshot() ); ?>" alt="<?php esc_html( acme_demo_setup_get_theme_name() ); ?>" />
+				<img class="ads-screenshot" src="<?php echo esc_url( acme_demo_setup_get_theme_screenshot() ); ?>" alt="<?php echo esc_attr( acme_demo_setup_get_theme_name() ); ?>" />
 				<div class="ads-notice">
 					<h2>
 						<?php
@@ -284,6 +287,10 @@ class Acme_Demo_Setup_Hooks {
 	 * @return array
 	 */
 	public function add_demo_lists( $current_demo_list ) {
+
+		if ( ! is_array( $current_demo_list ) ) {
+			$current_demo_list = array();
+		}
 
 		if ( acme_demo_setup_get_current_theme_author() != $this->theme_author ) {
 			return $current_demo_list;
