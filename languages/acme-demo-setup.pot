@@ -1,0 +1,541 @@
+# Copyright (C) 2026 acmethemes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Acme Demo Setup 2.1.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/acme-demo-setup\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-09T12:46:20+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: acme-demo-setup\n"
+
+#. Plugin Name of the plugin
+#: acme-demo-setup.php
+msgid "Acme Demo Setup"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: acme-demo-setup.php
+msgid "https://wordpress.org/plugins/acme-demo-setup/"
+msgstr ""
+
+#. Description of the plugin
+#: acme-demo-setup.php
+msgid "Install Template Demo Library for Acme Themes"
+msgstr ""
+
+#. Author of the plugin
+#: acme-demo-setup.php
+msgid "acmethemes"
+msgstr ""
+
+#. Author URI of the plugin
+#: acme-demo-setup.php
+msgid "https://www.acmethemes.com/"
+msgstr ""
+
+#: includes/api.php:54
+msgid "Theme Slug"
+msgstr ""
+
+#: includes/api.php:94
+msgid "Missing or invalid theme slug."
+msgstr ""
+
+#: includes/api.php:156
+#: includes/api.php:168
+msgid "Cheatin&#8217; huh?"
+msgstr ""
+
+#: includes/functions.php:32
+msgid "AcmeBlog"
+msgstr ""
+
+#: includes/functions.php:37
+msgid "AcmeBlogPro"
+msgstr ""
+
+#: includes/functions.php:42
+msgid "SuperMag"
+msgstr ""
+
+#: includes/functions.php:47
+msgid "SuperMagPro"
+msgstr ""
+
+#: includes/functions.php:52
+msgid "Corporate Plus"
+msgstr ""
+
+#: includes/functions.php:57
+msgid "Corporate Plus Pro"
+msgstr ""
+
+#: includes/functions.php:62
+msgid "Infinite Photography"
+msgstr ""
+
+#: includes/functions.php:67
+msgid "Infinite Photography Pro"
+msgstr ""
+
+#: includes/functions.php:72
+msgid "SuperNews"
+msgstr ""
+
+#: includes/functions.php:77
+msgid "SuperNewsPro"
+msgstr ""
+
+#: includes/functions.php:82
+msgid "Weblog"
+msgstr ""
+
+#: includes/functions.php:87
+msgid "WeblogPro"
+msgstr ""
+
+#: includes/functions.php:92
+msgid "DuperMag"
+msgstr ""
+
+#: includes/functions.php:97
+msgid "DuperMagPro"
+msgstr ""
+
+#: includes/functions.php:102
+msgid "AcmePhoto"
+msgstr ""
+
+#: includes/functions.php:107
+msgid "AcmePhotoPro"
+msgstr ""
+
+#: includes/functions.php:112
+msgid "Mercantile"
+msgstr ""
+
+#: includes/functions.php:117
+msgid "MercantilePro"
+msgstr ""
+
+#: includes/functions.php:122
+msgid "Read More"
+msgstr ""
+
+#: includes/functions.php:127
+msgid "Read More Pro"
+msgstr ""
+
+#: includes/functions.php:132
+msgid "Education Base"
+msgstr ""
+
+#: includes/functions.php:137
+msgid "Education Base Pro"
+msgstr ""
+
+#: includes/functions.php:142
+msgid "Prolific"
+msgstr ""
+
+#: includes/functions.php:147
+msgid "ProlificPro"
+msgstr ""
+
+#: includes/functions.php:152
+msgid "Medical Circle"
+msgstr ""
+
+#: includes/functions.php:157
+msgid "Medical Circle Pro"
+msgstr ""
+
+#: includes/functions.php:162
+msgid "Online Shop"
+msgstr ""
+
+#: includes/functions.php:167
+msgid "Online Shop Pro"
+msgstr ""
+
+#: includes/functions.php:172
+msgid "Event Star"
+msgstr ""
+
+#: includes/functions.php:177
+msgid "Event Star Pro"
+msgstr ""
+
+#: includes/functions.php:182
+msgid "Construction Field Pro"
+msgstr ""
+
+#: includes/functions.php:187
+msgid "Construction Field"
+msgstr ""
+
+#: includes/functions.php:192
+msgid "Beauty Studio Pro"
+msgstr ""
+
+#: includes/functions.php:197
+msgid "Beauty Studio"
+msgstr ""
+
+#: includes/functions.php:202
+msgid "Lawyer Zone Pro"
+msgstr ""
+
+#: includes/functions.php:207
+msgid "Lawyer Zone"
+msgstr ""
+
+#: includes/functions.php:212
+msgid "Travel Way Pro"
+msgstr ""
+
+#: includes/functions.php:217
+msgid "Travel Way"
+msgstr ""
+
+#: includes/functions.php:222
+msgid "Fitness Hub Pro"
+msgstr ""
+
+#: includes/functions.php:227
+msgid "Fitness Hub"
+msgstr ""
+
+#: includes/functions.php:232
+msgid "Restaurant Recipe Pro"
+msgstr ""
+
+#: includes/functions.php:237
+msgid "Restaurant Recipe"
+msgstr ""
+
+#: includes/functions.php:242
+msgid "Portfolio Web Pro"
+msgstr ""
+
+#: includes/functions.php:247
+msgid "Portfolio Web"
+msgstr ""
+
+#: includes/functions.php:252
+msgid "Feminine Style Pro"
+msgstr ""
+
+#: includes/functions.php:257
+msgid "Feminine Style"
+msgstr ""
+
+#: includes/functions.php:262
+msgid "WOW Blog"
+msgstr ""
+
+#: includes/functions.php:288
+#: includes/functions.php:324
+#: includes/functions.php:460
+#: includes/functions.php:526
+#: includes/functions.php:658
+#: includes/functions.php:697
+#: includes/functions.php:801
+#: includes/functions.php:836
+#: includes/functions.php:968
+#: includes/functions.php:1003
+#: includes/functions.php:1135
+#: includes/functions.php:1166
+#: includes/functions.php:1421
+#: includes/functions.php:1452
+#: includes/functions.php:1502
+#: includes/functions.php:1570
+#: includes/functions.php:1771
+#: includes/functions.php:1899
+#: includes/functions.php:2067
+#: includes/functions.php:2199
+#: includes/functions.php:2335
+#: includes/functions.php:2370
+#: includes/functions.php:2518
+#: includes/functions.php:2553
+#: includes/functions.php:2613
+#: includes/functions.php:2644
+#: includes/functions.php:2676
+#: includes/functions.php:2875
+#: includes/functions.php:3083
+#: includes/functions.php:3118
+#: includes/functions.php:3155
+#: includes/functions.php:3191
+#: includes/functions.php:3226
+#: includes/functions.php:3263
+#: includes/functions.php:3299
+#: includes/functions.php:3335
+#: includes/functions.php:3370
+#: includes/functions.php:3410
+#: includes/functions.php:3449
+#: includes/functions.php:3485
+#: includes/functions.php:3520
+#: includes/functions.php:3560
+#: includes/functions.php:3599
+#: includes/functions.php:3639
+#: includes/functions.php:3678
+#: includes/functions.php:3718
+#: includes/functions.php:3757
+msgid "Demo 1"
+msgstr ""
+
+#: includes/functions.php:291
+#: includes/functions.php:328
+#: includes/functions.php:360
+#: includes/functions.php:392
+#: includes/functions.php:428
+#: includes/functions.php:463
+#: includes/functions.php:494
+#: includes/functions.php:530
+#: includes/functions.php:562
+#: includes/functions.php:594
+#: includes/functions.php:626
+#: includes/functions.php:661
+#: includes/functions.php:701
+#: includes/functions.php:733
+#: includes/functions.php:769
+#: includes/functions.php:804
+#: includes/functions.php:840
+#: includes/functions.php:872
+#: includes/functions.php:904
+#: includes/functions.php:936
+#: includes/functions.php:971
+#: includes/functions.php:1007
+#: includes/functions.php:1039
+#: includes/functions.php:1071
+#: includes/functions.php:1103
+#: includes/functions.php:1138
+#: includes/functions.php:1170
+#: includes/functions.php:1211
+#: includes/functions.php:1252
+#: includes/functions.php:1293
+#: includes/functions.php:1334
+#: includes/functions.php:1375
+#: includes/functions.php:1424
+#: includes/functions.php:1456
+#: includes/functions.php:1479
+#: includes/functions.php:1505
+#: includes/functions.php:1537
+#: includes/functions.php:1574
+#: includes/functions.php:1607
+#: includes/functions.php:1640
+#: includes/functions.php:1673
+#: includes/functions.php:1706
+#: includes/functions.php:1738
+#: includes/functions.php:1774
+#: includes/functions.php:1805
+#: includes/functions.php:1836
+#: includes/functions.php:1867
+#: includes/functions.php:1903
+#: includes/functions.php:1935
+#: includes/functions.php:1967
+#: includes/functions.php:1999
+#: includes/functions.php:2035
+#: includes/functions.php:2070
+#: includes/functions.php:2101
+#: includes/functions.php:2136
+#: includes/functions.php:2167
+#: includes/functions.php:2203
+#: includes/functions.php:2235
+#: includes/functions.php:2271
+#: includes/functions.php:2303
+#: includes/functions.php:2338
+#: includes/functions.php:2374
+#: includes/functions.php:2410
+#: includes/functions.php:2446
+#: includes/functions.php:2482
+#: includes/functions.php:2521
+#: includes/functions.php:2557
+#: includes/functions.php:2585
+#: includes/functions.php:2616
+#: includes/functions.php:2648
+#: includes/functions.php:2679
+#: includes/functions.php:2714
+#: includes/functions.php:2754
+#: includes/functions.php:2794
+#: includes/functions.php:2834
+#: includes/functions.php:2879
+#: includes/functions.php:2920
+#: includes/functions.php:2960
+#: includes/functions.php:3001
+#: includes/functions.php:3042
+#: includes/functions.php:3086
+#: includes/functions.php:3122
+#: includes/functions.php:3159
+#: includes/functions.php:3194
+#: includes/functions.php:3230
+#: includes/functions.php:3266
+#: includes/functions.php:3303
+#: includes/functions.php:3338
+#: includes/functions.php:3374
+#: includes/functions.php:3413
+#: includes/functions.php:3453
+#: includes/functions.php:3488
+#: includes/functions.php:3524
+#: includes/functions.php:3563
+#: includes/functions.php:3603
+#: includes/functions.php:3642
+#: includes/functions.php:3682
+#: includes/functions.php:3721
+#: includes/functions.php:3760
+#: includes/init.php:136
+msgid "Acme Themes"
+msgstr ""
+
+#: includes/functions.php:356
+#: includes/functions.php:491
+#: includes/functions.php:558
+#: includes/functions.php:729
+#: includes/functions.php:868
+#: includes/functions.php:1035
+#: includes/functions.php:1207
+#: includes/functions.php:1475
+#: includes/functions.php:1534
+#: includes/functions.php:1603
+#: includes/functions.php:1802
+#: includes/functions.php:1931
+#: includes/functions.php:2098
+#: includes/functions.php:2231
+#: includes/functions.php:2406
+#: includes/functions.php:2581
+#: includes/functions.php:2711
+#: includes/functions.php:2916
+msgid "Demo 2"
+msgstr ""
+
+#: includes/functions.php:388
+#: includes/functions.php:590
+#: includes/functions.php:765
+#: includes/functions.php:900
+#: includes/functions.php:1067
+#: includes/functions.php:1248
+#: includes/functions.php:1636
+#: includes/functions.php:1833
+#: includes/functions.php:1963
+#: includes/functions.php:2133
+#: includes/functions.php:2267
+#: includes/functions.php:2442
+#: includes/functions.php:2751
+#: includes/functions.php:2956
+msgid "Demo 3"
+msgstr ""
+
+#: includes/functions.php:424
+#: includes/functions.php:622
+#: includes/functions.php:932
+#: includes/functions.php:1099
+#: includes/functions.php:1289
+#: includes/functions.php:1669
+#: includes/functions.php:1864
+#: includes/functions.php:1995
+#: includes/functions.php:2164
+#: includes/functions.php:2299
+#: includes/functions.php:2478
+#: includes/functions.php:2791
+#: includes/functions.php:2997
+msgid "Demo 4"
+msgstr ""
+
+#: includes/functions.php:817
+#: includes/functions.php:853
+#: includes/functions.php:885
+#: includes/functions.php:917
+#: includes/functions.php:949
+msgid "Gutentor"
+msgstr ""
+
+#: includes/functions.php:821
+#: includes/functions.php:857
+#: includes/functions.php:889
+#: includes/functions.php:921
+#: includes/functions.php:953
+#: includes/functions.php:3545
+#: includes/functions.php:3584
+#: includes/functions.php:3624
+#: includes/functions.php:3663
+#: includes/functions.php:3703
+#: includes/functions.php:3742
+msgid "Breadcrumb NavXT"
+msgstr ""
+
+#: includes/functions.php:825
+#: includes/functions.php:861
+#: includes/functions.php:893
+#: includes/functions.php:925
+#: includes/functions.php:957
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/functions.php:1330
+#: includes/functions.php:1702
+#: includes/functions.php:2031
+msgid "Demo 5"
+msgstr ""
+
+#: includes/functions.php:1371
+#: includes/functions.php:1734
+msgid "Demo 6"
+msgstr ""
+
+#: includes/functions.php:2831
+#: includes/functions.php:3038
+msgid "Demo 5 RTL"
+msgstr ""
+
+#: includes/hooks.php:97
+msgid "Demo Import "
+msgstr ""
+
+#: includes/hooks.php:97
+msgid "Demo Import"
+msgstr ""
+
+#: includes/hooks.php:127
+msgid "Processing..."
+msgstr ""
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link ending html tag.
+#: includes/hooks.php:149
+#, php-format
+msgid "Welcome! Thank you for choosing %1$s! To get started with ready-made starter site templates. Install the Advanced Import plugin and install Demo Starter Site within a single click"
+msgstr ""
+
+#: includes/hooks.php:155
+msgid "Clicking the button below will install and activate the Advanced Import plugin."
+msgstr ""
+
+#: includes/hooks.php:157
+msgid "Get started with the Theme"
+msgstr ""
+
+#: includes/hooks.php:158
+msgid "Get Started"
+msgstr ""
+
+#: includes/hooks.php:190
+msgid "Sorry, you are not allowed to install plugins on this site."
+msgstr ""
+
+#: includes/hooks.php:258
+msgid "Unable to connect to the filesystem. Please confirm your credentials."
+msgstr ""
+
+#: includes/hooks.php:326
+msgid "Import"
+msgstr ""
+
+#: includes/init.php:136
+#, php-format
+msgid "This plugin requires %s Theme to be activated to work."
+msgstr ""

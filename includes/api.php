@@ -88,10 +88,12 @@ if ( ! class_exists( 'Acme_Demo_Setup_Template_Library_Api' ) ) {
 		 * @return array|bool|\WP_Error
 		 */
 		public function fetch_templates( \WP_REST_Request $request ) {
-			if ( ! $request->get_param( 'theme-slug' ) ) {
-				return false;
-			}
 			$theme_slug = $request->get_param( 'theme-slug' );
+
+			if ( ! is_scalar( $theme_slug ) || '' === sanitize_key( (string) $theme_slug ) ) {
+				return new \WP_Error( 'rest_missing_param', __( 'Missing or invalid theme slug.', 'acme-demo-setup' ), array( 'status' => 400 ) );
+			}
+			$theme_slug = sanitize_key( (string) $theme_slug );
 
 			$templates = acme_demo_setup_get_templates_lists( $theme_slug );
 			return rest_ensure_response( $templates );

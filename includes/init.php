@@ -1,4 +1,7 @@
 <?php
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 /**
  * The file that defines the core plugin class
@@ -202,7 +205,7 @@ class Acme_Demo_Setup {
 
 		$plugin_admin = acme_demo_setup_hooks();
 		$this->loader->add_action( 'admin_init', $plugin_admin, 'redirect' );
-		$this->loader->add_action( 'advanced_import_demo_lists', $plugin_admin, 'add_demo_lists', 999 );
+		$this->loader->add_filter( 'advanced_import_demo_lists', $plugin_admin, 'add_demo_lists', 999 );
 		$this->loader->add_action( 'admin_menu', $plugin_admin, 'import_menu' );
 		$this->loader->add_filter( 'plugin_action_links_acme-demo-setup/acme-demo-setup.php', $plugin_admin, 'add_plugin_links', 10, 4 );
 		$this->loader->add_action( 'wp_ajax_acme_demo_setup_getting_started', $plugin_admin, 'install_advanced_import' );
