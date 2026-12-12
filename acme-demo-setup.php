@@ -17,7 +17,7 @@ if ( ! defined( 'WPINC' ) ) {
  * Requires Plugins:  advanced-import
  * Plugin URI:        https://wordpress.org/plugins/acme-demo-setup/
  * Description:       Install Template Demo Library for Acme Themes
- * Version:           2.1.3
+ * Version:           2.1.4
  * Author:            acmethemes
  * Author URI:        https://www.acmethemes.com/
  * License:           GPLv2 or later
@@ -29,7 +29,7 @@ if ( ! defined( 'WPINC' ) ) {
  */
 
 /*Define Constants for this plugin*/
-define( 'ACME_DEMO_SETUP_VERSION', '2.1.3' );
+define( 'ACME_DEMO_SETUP_VERSION', '2.1.4' );
 define( 'ACME_DEMO_SETUP_PLUGIN_NAME', 'acme-demo-setup' );
 define( 'ACME_DEMO_SETUP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ACME_DEMO_SETUP_URL', plugin_dir_url( __FILE__ ) );
