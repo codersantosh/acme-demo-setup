@@ -4,7 +4,7 @@ Contributors: acmethemes, codersantosh
 Tags: advanced import, demo import, dummydata, acmethemes, oneclick demo import
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 2.1.3
+Stable tag: 2.1.4
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -51,6 +51,9 @@ If you have the issues on the plugin [Visit Support Page](https://wordpress.org/
 1. Acme Demo Setup
 
 == Changelog ==
+
+= 2.1.4 – 2026-12-12 =
+* Fixed: Escaped admin notice and welcome text output; redirect handling separated from exit.
 
 = 2.1.3 – 2026-12-09 =
 * Fixed: Theme detection now matches AcmeThemes authors case- and format-insensitively ("Acme Themes" display-name themes now activate the integration instead of silently doing nothing).

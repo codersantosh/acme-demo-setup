@@ -133,7 +133,8 @@ class Acme_Demo_Setup {
 
 		$search_url = in_array( 'acmethemes', array_keys( wp_get_themes() ), true ) ? admin_url( 'theme-install.php?search=acmethemes' ) : admin_url( 'theme-install.php?search=acmethemes' );
 
-		echo '<div class="error notice is-dismissible"><p><strong>' . $this->plugin_full_name . '</strong> &#8211; ' . sprintf( esc_html__( 'This plugin requires %s Theme to be activated to work.', 'acme-demo-setup' ), '<a href="' . esc_url( $search_url ) . '">' . esc_html__( 'Acme Themes', 'acme-demo-setup' ) . '</a>' ) . '</p></div>';
+		/* translators: %s is the required theme name, linked to the theme installer. */
+		echo '<div class="error notice is-dismissible"><p><strong>' . esc_html( $this->plugin_full_name ) . '</strong> &#8211; ' . wp_kses_post( sprintf( esc_html__( 'This plugin requires %s Theme to be activated to work.', 'acme-demo-setup' ), '<a href="' . esc_url( $search_url ) . '">' . esc_html__( 'Acme Themes', 'acme-demo-setup' ) . '</a>' ) ) . '</p></div>';
 	}
 
 	/**

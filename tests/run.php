@@ -504,8 +504,8 @@ run_case(
 		$stable = preg_match( '/^Stable tag: (.+)$/m', $readme, $m ) ? trim( $m[1] ) : '';
 		$section = substr( $readme, strpos( $readme, '== Changelog ==' ) );
 		$latest  = preg_match( '/^= ([0-9]+\.[0-9]+\.[0-9]+)[^\n]*=$/m', $section, $m ) ? $m[1] : '';
-		check( '2.1.3' === $header, "metadata: header 2.1.3 (got $header)" );
-		check( defined( 'ACME_DEMO_SETUP_VERSION' ) && '2.1.3' === ACME_DEMO_SETUP_VERSION, 'metadata: constant matches header' );
+		check( '2.1.4' === $header, "metadata: header 2.1.4 (got $header)" );
+		check( defined( 'ACME_DEMO_SETUP_VERSION' ) && '2.1.4' === ACME_DEMO_SETUP_VERSION, 'metadata: constant matches header' );
 		check( $stable === $header, 'metadata: Stable tag matches header' );
 		check( $latest === $header, 'metadata: newest changelog entry matches header' );
 		check( preg_match( '/^Requires PHP: 7\.2$/m', $readme ) === 1, 'metadata: readme Requires PHP 7.2' );
@@ -524,7 +524,7 @@ run_case(
 		$funcs = file_get_contents( $root . '/includes/functions.php' );
 		check( false === strpos( $funcs, 'http://www.demo.acmethemes.com' ) && false === strpos( $funcs, 'http://demo.acmethemes.com' ), 'data: no http demo hosts remain' );
 		$pot = file_exists( $root . '/languages/acme-demo-setup.pot' ) ? file_get_contents( $root . '/languages/acme-demo-setup.pot' ) : '';
-		check( false !== strpos( $pot, 'Project-Id-Version: Acme Demo Setup 2.1.3' ), 'metadata: POT regenerated for 2.1.3' );
+		check( false !== strpos( $pot, 'Project-Id-Version: Acme Demo Setup 2.1.4' ), 'metadata: POT regenerated for 2.1.4' );
 	}
 );
 

@@ -83,7 +83,8 @@ class Acme_Demo_Setup_Hooks {
 		if ( get_option( '__acme_demo_setup_do_redirect' ) ) {
 			update_option( '__acme_demo_setup_do_redirect', false );
 			if ( ! is_multisite() ) {
-				exit( wp_redirect( admin_url( 'themes.php?page=advanced-import' ) ) );
+				wp_redirect( admin_url( 'themes.php?page=advanced-import' ) );
+				exit;
 			}
 		}
 	}
@@ -147,7 +148,7 @@ class Acme_Demo_Setup_Hooks {
 						printf(
 						/* translators: 1: welcome page link starting html tag, 2: welcome page link ending html tag. */
 							esc_html__( 'Welcome! Thank you for choosing %1$s! To get started with ready-made starter site templates. Install the Advanced Import plugin and install Demo Starter Site within a single click', 'acme-demo-setup' ),
-							'<strong>' . wp_get_theme()->get( 'Name' ) . '</strong>'
+							'<strong>' . esc_html( wp_get_theme()->get( 'Name' ) ) . '</strong>'
 						);
 						?>
 					</h2>
